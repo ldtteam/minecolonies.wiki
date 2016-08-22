@@ -18,7 +18,10 @@ to
 import my.company.package.*;
 /**/
 ```
-- The above applies to `static` imports that matches `*Utils` and `enum`
+
+### Static Imports
+
+- The only allowed `static` imports are those that match `*Utils` and `enum`
 
 ## Flags
 
