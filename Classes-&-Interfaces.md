@@ -2,7 +2,6 @@
 - Named in `UpperCamelCase` convention
 
 ## Imports
-- No `static` imports
 - If 5 or more classes from 1 `package` are used, convert to wildcard (`package.*`) import
 ```java
 /**/
@@ -19,6 +18,7 @@ to
 import my.company.package.*;
 /**/
 ```
+- The above applies to classes that matches `*Utils` and `enum`
 
 ## Flags
 
