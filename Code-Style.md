@@ -2,5 +2,5 @@
 
 - [[General|general]]
 - [[Variables|variables]]
-- [[Classes|classes]]
+- [[Classes & Interfaces|Classes-&-Interfaces]]
 - [[Methods|methods]]
