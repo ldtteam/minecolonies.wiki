@@ -5,32 +5,40 @@
 - No `static` imports
 - If 5 or more classes from 1 `package` are used, convert to wildcard (`package.*`) import
 ```java
+/**/
 import my.company.package.ClassA;
 import my.company.package.ClassB;
 import my.company.package.ClassC;
 import my.company.package.ClassD;
 import my.company.package.ClassE;
+/**/
 ```
 to
 ```java
+/**/
 import my.company.package.*;
+/**/
 ```
 
 ## Flags
 
 - `abstract` assumes the `class` name starts with `Abstract`
 ```java
+/**/
 public abstract class AbstractMyClassName
 {
     // abstract class content
 }
+/**/
 ```
 - `interface` assumes the `class` name starts with `I`
 ```java
+/**/
 public interface IMyInterfaceName
 {
     // interface content
 }
+/**/
 ```
 
 ## Braces
@@ -38,11 +46,12 @@ public interface IMyInterfaceName
 - On new line
 
 ```java
-@Annotation(key="value")
+/**/
 public class MyClassName
 {
     // class content
 }
+/**/
 ```
 
 ## Applies to
