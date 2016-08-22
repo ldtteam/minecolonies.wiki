@@ -5,5 +5,5 @@ Welcome to the MineColonies wiki!
 - [[Code Style|Code-Style]]
  - [[General|general]]
  - [[Variables|variables]]
- - [[Classes|classes]]
+ - [[Classes & Interfaces|Classes-&-Interfaces]]
  - [[Methods|methods]]
