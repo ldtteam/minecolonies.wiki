@@ -11,7 +11,7 @@ Do as needed or required.
 ## Parameters
 
 - Make parameters `final`
-- Named in `lowerCamelCase` convention
+- Refer to [[Variables|variables]]
 ```java
 public void doSomething(final String fooBar)
 {
