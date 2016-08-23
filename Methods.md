@@ -32,10 +32,10 @@ public void doSomething( )
 }
 /**/
 ```
-- Add one `white space` between parameters
+- Add one `white space` after `,`
 ```java
 /**/
-public void doSomething( String foo, String bar)
+public void doSomething(String foo, String bar)
 {
     // Method content
 }
