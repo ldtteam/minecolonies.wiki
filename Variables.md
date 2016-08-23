@@ -5,6 +5,25 @@
 ## Usage
 
 - Declare variables close to the location where they are used.
+- Fields my references via `this` operator
+```java
+/**/
+public class MyClass
+{
+    private final int initial = 0;
+
+    /**/
+
+    public void someMethod( )
+    {
+        final int initial = this.initial;
+        // Other method content
+    }
+
+    /**/
+}
+/**/
+```
 
 ## Receiving variables
 
@@ -13,7 +32,7 @@
 /**/
 public void someMethod( )
 {
-    final Object object = other.getObject();
+    final Object object = this.other.getObject();
 
     if ( checkCondition( ) )
     {
