@@ -1,6 +1,6 @@
 Welcome to the MineColonies wiki!
 
-## ToC
+## Table of Contents
 
 - [[Code Style|Code-Style]]
  - [[General|general]]
