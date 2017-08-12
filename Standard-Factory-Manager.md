@@ -22,21 +22,21 @@ The factory also has methods to handle serialization and deserialization of the 
 ## Why both a Factory and a IoC-Controller
 The advantage of using an IoC-Controller is that it can function as an abstraction layer between between the implementation of the `IFactory<Input, Output>` interface and the requestor. This is especially usefull in cases were a Interface is requested as type (e.a.: IToken, or IRequest) as this allows for switching out the actuall implementation as well as having a single point to contact when a new instance of a type is needed, without having to know which factory is needed to construct a given type.
 ## How to ...
-### make a new Factory.
+### ... make a new Factory.
 It is simple really implement the methods of the IFactory<Input, Ouput> Interface.
 If you need to (de)serialize other objects during the (de)serialization process, you are given an instance of an `IFactoryController` which is the Interface that the SFC implements, you can call its methods to serialize and deserialize objects as long as they are known to the controller.
-### register a newly created Factory to the SFC
+### ... register a newly created Factory to the SFC
 The class `StandardFactoryControllerInitializer` handles the initialization of the SFC in its `onPreInit()` method.
 In it make a call to `StandardFactoryController.getInstance().registerNewFactory(factory)`, where `factory` is a instance of your new `IFactory<Input, Output>.`
-### create a new Factory that takes NO input
+### ... create a new Factory that takes NO input
 Again implement the `IFactory<Input, Output>` Interface, but this time use the `FactoryVoidInput<Output>` as the input type. The SFC will then know that no input for this factory is required and will substitute in when a new instance of your type is requested.
-### create a new Instance of type: '`Type`'
+### ... create a new Instance of type: '`Type`'
 `Type instance = StandardFactoryController.getInstance().getNewInstance(inputType, new TypeToken<Type> {}, additionalParam1, additionalParam2);`
-### create a new Instance of type: '`NoArgs`' that takes no Input.
+### ... create a new Instance of type: '`NoArgs`' that takes no Input.
 `NoArgs instance = StandardFactoryController.getInstance().getNewInstance(new TypeToken<NoArgs> {});`
-### serialize a Object
+### ... serialize a Object
 `NBTTagCompound nbt = StandardFactoryController.getInstance().serialize(object);`
-### deserialize a Object of type: '`Deser`'
+### ... deserialize a Object of type: '`Deser`'
 `Deser deserialized = StandardFactoryController.getInstance().deserialize(nbt);`
 ## Examples for IFactory implementations
 The following classes are examples of implementations of the IFactory class:
