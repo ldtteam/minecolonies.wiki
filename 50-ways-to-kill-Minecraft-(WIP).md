@@ -7,3 +7,4 @@ This will be a list of all common errors which can have fatal consequences consi
 5. Set delays on every possible exit point.
 6. Don't request items every ticks, set delays.
 7. Don't fill up global lists, you have to either make sure to clear them or only build local lists.
+8. Catch Exceptions on different Threads and log those.
