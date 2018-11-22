@@ -1,4 +1,5 @@
 Welcome to the MineColonies wiki!
+
 If you're looking for the ingame wiki check here: https://wiki.minecolonies.com/
 ## Table of Contents
 
