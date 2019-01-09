@@ -4,7 +4,8 @@
 
 ## Usage
 
-- Declare variables close to the location where they are used.
+- Declare variables close to the location where they are used within Methods.
+- Fields are declared at the beginning of each class over the constructor.
 - Fields my references via `this` operator
 ```java
 /**/
