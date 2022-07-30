@@ -92,7 +92,7 @@ As already mentioned, if you put a Blueprint-Pack in the "blueprints" folder in 
 
 # Special Mechanics:
 
-There are some special blocks that alter the behavior of blueprints. If the block is the anchor of the blueprint, it will change the way the blueprint behaves or is displayed. This is just a superficial description, a more detailed one can be found in the developer's guide here.
+There are some special blocks that alter the behavior of blueprints. If the block is the anchor of the blueprint, it will change the way the blueprint behaves or is displayed. This is just a superficial description, a more detailed one can be found in the developer's guide [here](https://github.com/ldtteam/minecolonies/wiki/Blueprint-Packs-for-Developers).
 
 ## Anchors:
 
