@@ -90,7 +90,29 @@ Finally, the "pack-format" is a structurize internal thing, in case we'd change 
 
 As already mentioned, if you put a Blueprint-Pack in the "blueprints" folder in your server root, the packs get distributed to clients automatically on connect. Make sure to increment the version number when you update pack such that clients get updated automatically on connect again.
 
+# Special Mechanics:
 
+There are some special blocks that alter the behavior of blueprints. If the block is the anchor of the blueprint, it will change the way the blueprint behaves or is displayed. This is just a superficial description, a more detailed one can be found in the developer's guide here.
+
+## Anchors:
+
+An old concept are anchors. Some blocks are internally marked as anchors and if such a block exists in the blueprint you created it will be automatically used an anchor for rotation and mirroring.
+
+## Invisible blueprints
+
+Some blocks are marked as potentially invisible. Such that, if such a block is in your blueprint, the blueprint will never show up in the buildtool window (e.g. barracks towers from minecolonies). Others might need an "invisible" tag with the tag tool.
+
+# Requirements
+
+Some other blocks have special requirements and cannot be placed anywhere in the world or not without fulfilling other requirements first. You can see which requirements those are by hovering the blueprint in the UI.
+
+# Leveled
+
+Again others can be leveled and will automatically be bunched together (e.g. wall1, wall2, wall3) and will have a special level selector them.
+
+# Named
+
+Then there are named blueprints, where it doesn't matter which name you gave the file, as the name of the anchor is displayed. If you to several with the same name, similar to the leveling, they will be bunched together and you can then see an "alternative selector" when clicking on the blueprint.
 
 
 
